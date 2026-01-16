@@ -1,1 +1,1 @@
-Welcome to the bbssync wiki!
+Dies ist das Wiki für die BBSSync Server Software.
