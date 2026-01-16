@@ -9,3 +9,6 @@
    `./upgrade.sh` oder `sh upgrade.sh`
 
 Der Webserver wird während des Upgrades abgeschaltet. Es wird immer eine Sicherheitskopie der letzten Version im Verzeichnis `/var/bbssync/backup` hinterlegt. Bei einem erneuten Upgrade wird diese Version gelöscht und überschrieben.
+
+## Besonderheiten
+Bei dem Upgrade über das Upgrade Script werden die NGINX und Samba konfigurattion **NICHT** getauscht, wenn man hier ein Upgrade der Konfiguration vornehmen möchte/muss, muss dies händisch passieren
