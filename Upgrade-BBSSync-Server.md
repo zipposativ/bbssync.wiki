@@ -1,4 +1,7 @@
 # Ein Update für BBSSync Server einspielen
+
+Es sollte vorher immer ein Backup des Gesamten Servers erstellt werden, damit die Konfiguration wieder hergestellt werden kann.
+
 1. Klonen Sie das Repository:  
    `git clone https://github.com/zipposativ/bbssync.git`  
    Danach wechseln Sie in das Verzeichnis:  
